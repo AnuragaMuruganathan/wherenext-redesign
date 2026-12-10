@@ -1,0 +1,13 @@
+{
+  "site": "wherenext",
+  "industry": "retreat-venue",
+  "style": { "primary": "#29 Monochromatic UI", "supporting": [], "layout": ["#65 Immersive Full-Screen", "#27 Bento Grid"], "interaction": ["#18 Cinematic Scrollytelling", "#72 Scroll-Triggered Animation"] },
+  "fonts": ["Outfit"],
+  "palette": ["#0b0b0b", "#d6062a", "#f4f2ee"],
+  "hero": "full-bleed crossfading aerial/pool/shala photos with slow zoom, giant left-aligned heading with red X compass mark, two buttons, thumbnail strip of the three venue views on the right",
+  "sections": ["crossfade hero", "venue split with 3-photo mosaic", "6-tile facility bento with hover detail", "rooms list + floor-plan switcher", "host reviews on black with photo", "add-on tabs with photo trio + price list", "rental tabs (retreat/corporate/photo shoot/hourly)", "location map + rice terrace", "eco facts over solar photo", "season pricing year toggle + FAQ accordion", "contact form + compact footer"],
+  "motifs": ["red crossed compass arrows from the Where NeXt logo X"],
+  "components": ["HeroCrossfade", "FacilityBento", "FloorPlanSwitch", "AddonTabs", "RentalTabs", "SeasonToggle", "FaqAccordion"],
+  "header": "sticky solid black bar, logo left, menu right, red enquire button",
+  "footer": "compact black strip with white logo, links, contact"
+}

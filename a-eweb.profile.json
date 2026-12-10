@@ -1,0 +1,18 @@
+{
+  "site": "wherenext",
+  "originalUrl": "https://wherenext.travel/",
+  "originalDomain": "wherenext.travel",
+  "siteType": "single-page",
+  "industry": "retreat-venue",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Outfit (closest Google match to the geometric OASIS wordmark)", "allowed": ["Outfit"], "maxFamilies": 1 },
+  "colours": { "brand": ["#0b0b0b", "#d6062a"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#29 Monochromatic UI", "supporting": [], "layout": ["#65 Immersive Full-Screen", "#27 Bento Grid"], "interaction": ["#18 Cinematic Scrollytelling", "#72 Scroll-Triggered Animation"] },
+  "notes": ["User: grid/tile gaps must be <= 5px", "No play/pause buttons, no slide numbers", "Header sticky with solid bar; sections sized below it so nothing sits under it"]
+}
